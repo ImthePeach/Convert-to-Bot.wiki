@@ -3,31 +3,31 @@
 * Postman (an extension for Google Chrome, get it at http://getpostman.com)
 
 **Steps**:   
-1. Open https://discordapp.com/developers/applications/me          
-2. If you are required to log in your Discord account, do it      
-3. Click the button that says "New Application". Fill in the information and press "Create Application"     
-4. You will see the button "Create a bot account". If you are going to create a new account, press it. If you have an existing account, don't press it, but continue reading. Before you continue, write down the app ID.       
-5. Now open https://discordapp.com/channels/@me. Log out of your account, and login with your bot account.         
-6. Press F12 to open the Developer Console         
-7. Press the Network tab, and type a message. Click on the "typing" text that just appeared       
-8. Open Headers           
-9. Search for something like this: `authorization:MTEyMTU0ODU2OTM1OTgxMDU2` (your token will be longer). Save it, and don't give it to anyone! If you give it, your account is at risk.    
-10. Now do the same with your account. Remember to type down both tokens!      
-11. Open Postman.   
-12. Postman will ask you to create an account. We don't need that, press Skip at the bottom   
-13. Press the word GET and change it to POST   
-14. In the field where it says "Enter request URL" type this: https://discordapp.com/api/oauth2/applications/:id/bot. Change `:id` to the ID you got (eg. /10101010101/bot)         
+* Open https://discordapp.com/developers/applications/me          
+* If you are required to log in your Discord account, do it      
+* Click the button that says "New Application". Fill in the information and press "Create Application"     
+* You will see the button "Create a bot account". If you are going to create a new account, press it. If you have an existing account, don't press it, but continue reading. Before you continue, write down the app ID.       
+* Now open https://discordapp.com/channels/@me. Log out of your account, and login with your bot account.         
+* Press F12 to open the Developer Console         
+* Press the Network tab, and type a message. Click on the "typing" text that just appeared       
+* Open Headers           
+* Search for something like this: `authorization:MTEyMTU0ODU2OTM1OTgxMDU2` (your token will be longer). Save it, and don't give it to anyone! If you give it, your account is at risk.    
+* Now do the same with your account. Remember to type down both tokens!      
+* Open Postman.   
+* Postman will ask you to create an account. We don't need that, press Skip at the bottom   
+* Press the word GET and change it to POST   
+* In the field where it says "Enter request URL" type this: https://discordapp.com/api/oauth2/applications/:id/bot. Change `:id` to the ID you got (eg. /10101010101/bot)         
  __DON'T CLICK SEND!__   
-15. Press the button Headers. Press the field key, and a new row with a tick should appear. Make 2 rows (there will be 3 including the one that makes new rows). Type this in the first row: (syntax is key - value)  
+* Press the button Headers. Press the field key, and a new row with a tick should appear. Make 2 rows (there will be 3 including the one that makes new rows). Type this in the first row: (syntax is key - value)  
 `Authorization - your token, not the bot's one`   
 `Content-Type - application/json`   
-16. Now press body, press raw and type this in the text field:
+* Now press body, press raw and type this in the text field:
 ```
 {
     "token": "putbottokenhere"
 }
 ```
-17. Press Send! If you did everything correctly, you should have got this:
+* Press Send! If you did everything correctly, you should have got this:
 ```
 {
 "username": "botnamehere", <--- your bot's username
