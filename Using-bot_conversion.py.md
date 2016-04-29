@@ -25,8 +25,8 @@ OWNER_PASSWORD = 'mypassword123'
 
 BOT_EMAIL = 'notasgoodofanemail@provider.com'
 BOT_PASSWORD = 'thispasswordsux123'
-```  
-4. After editing those 4 lines SAVE the file and EXIT.  
-5. Now double click the `bot_conversion.py` file to run it.  
+```   
+4. After editing those 4 lines SAVE the file and EXIT.
+5. Now double click the `bot_conversion.py` file to run it.
 
 __Congratulations!__ You just converted your bot account to a bot one in the API. That account now has that fancy bot badge! You can find your bots token at this url: https://discordapp.com/developers/applications/me inside the application that was created on that page!  
