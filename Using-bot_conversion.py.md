@@ -6,9 +6,9 @@
 **DO NOT USE YOUR OWN PERSONAL (MAIN) ACCOUNT, I AM NOT RESPONSIBLE IF YOU BECOME A BASTIAN**  
 
 **Steps**:  
-1. Ensure you have all required parts posted above.  
-2. Open `bot_conversion.py` file with a text editor of your choosing. (Do NOT use Notepad, use Notepad++ or any other 3rd party editor)  
-3. Within the file you will see a portion near the top that looks like this:  
+1. Ensure you have all required parts posted above.
+2. Open `bot_conversion.py` file with a text editor of your choosing. (Do NOT use Notepad, use Notepad++ or any other 3rd party editor)
+3. Within the file you will see a portion near the top that looks like this:
 ```
 OWNER_EMAIL = 'email'
 OWNER_PASSWORD = 'password'
@@ -16,7 +16,7 @@ OWNER_PASSWORD = 'password'
 BOT_EMAIL = 'email'
 BOT_PASSWORD = 'password'
 ```
-Edit those accordingly  
+Edit those accordingly
 
 **Example:**  
 ```
