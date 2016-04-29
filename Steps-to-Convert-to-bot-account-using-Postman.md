@@ -1,4 +1,4 @@
-What you need:
+**What you need**:
 * Google Chrome
 * Postman (an extension for Google Chrome, get it at http://getpostman.com)
 
