@@ -11,7 +11,7 @@
 * Press F12 to open the Developer Console         
 * Press the Network tab, and type a message. Click on the "typing" text that just appeared       
 * Open Headers           
-* Search for something like this: `authorization:MTEyMTU0ODU2OTM1OTgxMDU2` (your token will be longer). Save it, and don't give it to anyone! If you give it, your account is at risk.    
+* Search for something like this: `authorization:alkdfOISDOn223welkD` (your token will be longer). Save it, and don't give it to anyone! If you give it, your account is at risk.    
 * Now do the same with your account. Remember to type down both tokens!      
 * Open Postman.   
 * Postman will ask you to create an account. We don't need that, press Skip at the bottom   
