@@ -15,7 +15,7 @@ OWNER_PASSWORD = 'password'
 
 BOT_EMAIL = 'email'
 BOT_PASSWORD = 'password'
-```  
+```
 Edit those accordingly  
 
 **Example:**  
@@ -25,7 +25,7 @@ OWNER_PASSWORD = 'mypassword123'
 
 BOT_EMAIL = 'notasgoodofanemail@provider.com'
 BOT_PASSWORD = 'thispasswordsux123'
-```   
+```
 4. After editing those 4 lines SAVE the file and EXIT.
 5. Now double click the `bot_conversion.py` file to run it.
 
