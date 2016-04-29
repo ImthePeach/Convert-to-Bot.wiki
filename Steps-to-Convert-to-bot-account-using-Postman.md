@@ -1,3 +1,7 @@
+What you need:
+* Google Chrome
+* Postman (an extension for Google Chrome, get it at http://getpostman.com)
+
 **Steps**:   
 1. Open https://discordapp.com/developers/applications/me          
 2. If you are required to log in your Discord account, do it      
