@@ -9,7 +9,7 @@
 8. Open Headers           
 9. Search for something like this: `authorization:MTEyMTU0ODU2OTM1OTgxMDU2` (your token will be longer). Save it, and don't give it to anyone! If you give it, your account is at risk.    
 10. Now do the same with your account. Remember to type down both tokens!      
-11. Open Postman. We are getting into the hard part so READ. EVERY. SINGLE. STEP!   
+11. Open Postman.   
 12. Postman will ask you to create an account. We don't need that, press Skip at the bottom   
 13. Press the word GET and change it to POST   
 14. In the field where it says "Enter request URL" type this: https://discordapp.com/api/oauth2/applications/:id/bot. Change `:id` to the ID you got (eg. /10101010101/bot)         
