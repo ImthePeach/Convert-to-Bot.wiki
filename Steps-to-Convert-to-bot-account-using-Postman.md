@@ -1,3 +1,6 @@
+#Standard account to Bot account conversion using Postman
+###NOTE: This is the longer/harder way. Using the conversion file in this repository is easier and faster. (See that wiki for instructions)
+
 **What you need**:
 * Google Chrome
 * Postman (an extension for Google Chrome, get it at http://getpostman.com)
